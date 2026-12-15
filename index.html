@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe 상태 공간 트리 - 자료구조/알고리즘 프로젝트</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="gameContainer">
+      <div id="info">
+        <h2>Tic-Tac-Toe<br />상태 공간 트리</h2>
+        <p>상태 수: <span id="stateCount">0</span></p>
+        <p>엣지 수: <span id="edgeCount">0</span></p>
+        <hr />
+        <h3>자료구조</h3>
+        <p>• 트리: 상태 공간 트리</p>
+        <p>• 그래프: 인접 리스트</p>
+        <p>• 배열: 상태 저장</p>
+        <hr />
+        <h3>알고리즘</h3>
+        <p>• BFS: 상태 공간 탐색</p>
+        <p>• Force-directed: 그래프 레이아웃</p>
+        <hr />
+        <h3>조작법</h3>
+        <p>• 보드 모드: 빈 칸 클릭하여 수 두기</p>
+        <p>• 트리 모드: 드래그로 화면 이동</p>
+        <p>• 트리 모드: 휠로 줌 인/아웃</p>
+        <p>• 트리 모드: 노드 클릭으로 상태 보기</p>
+        <p>• R 키: 레이아웃 재계산</p>
+        <p>• B 키: 보드 모드로 돌아가기</p>
+      </div>
+      <div id="canvasContainer"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
